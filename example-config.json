@@ -1,0 +1,16 @@
+{
+    "standart_ttl": [1, 64, 128, 255],
+    "THRESHOLD": 50,
+    "username": "test15",
+    "password": "test",
+    "api_token": "6a2eda0be8f2c972a391bc2a507bbc28b69bb94e8c388673129157aff1be3e79",
+    "device_ip": "192.168.56.3",
+    "agent_uuid": "dd3f819b-8ce4-428e-9652-88b386b32d4e",
+    "address": "http://192.168.56.1:3001",
+    "dns": [
+        "test.com",
+        "mail.ru",
+        "vk.ru"
+    ]
+
+}

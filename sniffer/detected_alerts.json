@@ -1,0 +1,122 @@
+[
+  {
+    "time": 1758272921.9596593,
+    "alert": "IP source mismatch: 10.0.2.8 has MAC 70:c7:21:c6:ae:a9 (expected 08:00:27:5a:dc:41)",
+    "summary": "Ether / 10.0.2.8 > 224.0.0.22 igmp / Raw"
+  },
+  {
+    "time": 1758272921.9690273,
+    "alert": "IP source mismatch: 10.0.2.8 has MAC 70:c7:21:c6:ae:a9 (expected 08:00:27:5a:dc:41)",
+    "summary": "Ether / 10.0.2.8 > 224.0.0.22 igmp / Raw"
+  },
+  {
+    "time": 1758272921.9720602,
+    "alert": "IP source mismatch: 10.0.2.8 has MAC 70:c7:21:c6:ae:a9 (expected 08:00:27:5a:dc:41)",
+    "summary": "Ether / 10.0.2.8 > 224.0.0.22 igmp / Raw"
+  },
+  {
+    "time": 1758272922.0714805,
+    "alert": "IP source mismatch: 10.0.2.8 has MAC 70:c7:21:c6:ae:a9 (expected 08:00:27:5a:dc:41)",
+    "summary": "Ether / IP / UDP / mDNS Qry b'_nfs._tcp.local.'"
+  },
+  {
+    "time": 1758272922.0757802,
+    "alert": "IP source mismatch: 10.0.2.8 has MAC 70:c7:21:c6:ae:a9 (expected 08:00:27:5a:dc:41)",
+    "summary": "Ether / IP / UDP / mDNS Ans b'_ftp._tcp.local.'"
+  },
+  {
+    "time": 1758272922.0832365,
+    "alert": "IP source mismatch: 10.0.2.8 has MAC 70:c7:21:c6:ae:a9 (expected 08:00:27:5a:dc:41)",
+    "summary": "Ether / IP / UDP / mDNS Qry b'altsrv._ftp._tcp.local.'"
+  },
+  {
+    "time": 1758272922.1282675,
+    "alert": "IP source mismatch: 10.0.2.8 has MAC 70:c7:21:c6:ae:a9 (expected 08:00:27:5a:dc:41)",
+    "summary": "Ether / IP / UDP 10.0.2.8:hostmon > 224.0.0.252:hostmon / LLMNRQuery who has 'altsrv.'"
+  },
+  {
+    "time": 1758272922.177012,
+    "alert": "IP source mismatch: 10.0.2.8 has MAC 70:c7:21:c6:ae:a9 (expected 08:00:27:5a:dc:41)",
+    "summary": "Ether / IP / UDP / mDNS Qry b'altsrv._smb._tcp.local.'"
+  },
+  {
+    "time": 1758272922.332442,
+    "alert": "IP source mismatch: 10.0.2.8 has MAC 70:c7:21:c6:ae:a9 (expected 08:00:27:5a:dc:41)",
+    "summary": "Ether / IP / UDP / mDNS Qry b'altsrv._ftp._tcp.local.'"
+  },
+  {
+    "time": 1758272922.423073,
+    "alert": "IP source mismatch: 10.0.2.8 has MAC 70:c7:21:c6:ae:a9 (expected 08:00:27:5a:dc:41)",
+    "summary": "Ether / IP / UDP 10.0.2.8:hostmon > 224.0.0.252:hostmon / LLMNRQuery who has 'altsrv.'"
+  },
+  {
+    "time": 1758272922.5832427,
+    "alert": "IP source mismatch: 10.0.2.8 has MAC 70:c7:21:c6:ae:a9 (expected 08:00:27:5a:dc:41)",
+    "summary": "Ether / IP / UDP / mDNS Qry b'altsrv._ftp._tcp.local.'"
+  },
+  {
+    "time": 1758272922.6739867,
+    "alert": "IP source mismatch: 10.0.2.8 has MAC 70:c7:21:c6:ae:a9 (expected 08:00:27:5a:dc:41)",
+    "summary": "Ether / IP / UDP 10.0.2.8:hostmon > 224.0.0.252:hostmon / LLMNRQuery who has 'altsrv.'"
+  },
+  {
+    "time": 1758272922.7756555,
+    "alert": "IP source mismatch: 10.0.2.8 has MAC 70:c7:21:c6:ae:a9 (expected 08:00:27:5a:dc:41)",
+    "summary": "Ether / 10.0.2.8 > 224.0.0.22 igmp / Raw / Padding"
+  },
+  {
+    "time": 1758272922.783611,
+    "alert": "IP source mismatch: 10.0.2.8 has MAC 70:c7:21:c6:ae:a9 (expected 08:00:27:5a:dc:41)",
+    "summary": "Ether / IP / UDP / mDNS Ans [b'']"
+  },
+  {
+    "time": 1758272923.071989,
+    "alert": "IP source mismatch: 10.0.2.8 has MAC 70:c7:21:c6:ae:a9 (expected 08:00:27:5a:dc:41)",
+    "summary": "Ether / IP / UDP / mDNS Qry b'_nfs._tcp.local.'"
+  },
+  {
+    "time": 1758272923.135614,
+    "alert": "IP source mismatch: 10.0.2.8 has MAC 70:c7:21:c6:ae:a9 (expected 08:00:27:5a:dc:41)",
+    "summary": "Ether / IP / UDP / mDNS Ans b'_ftp._tcp.local.'"
+  },
+  {
+    "time": 1758272923.8423448,
+    "alert": "IP source mismatch: 10.0.2.8 has MAC 70:c7:21:c6:ae:a9 (expected 08:00:27:5a:dc:41)",
+    "summary": "Ether / IP / UDP / mDNS Ans [b'']"
+  },
+  {
+    "time": 1758272925.0739431,
+    "alert": "IP source mismatch: 10.0.2.8 has MAC 70:c7:21:c6:ae:a9 (expected 08:00:27:5a:dc:41)",
+    "summary": "Ether / IP / UDP / mDNS Qry b'_nfs._tcp.local.'"
+  },
+  {
+    "time": 1758272925.1938727,
+    "alert": "IP source mismatch: 10.0.2.8 has MAC 70:c7:21:c6:ae:a9 (expected 08:00:27:5a:dc:41)",
+    "summary": "Ether / IP / UDP / mDNS Ans b'_ftp._tcp.local.'"
+  },
+  {
+    "time": 1758272925.9019501,
+    "alert": "IP source mismatch: 10.0.2.8 has MAC 70:c7:21:c6:ae:a9 (expected 08:00:27:5a:dc:41)",
+    "summary": "Ether / IP / UDP / mDNS Ans [b'']"
+  },
+  {
+    "time": 1758272929.075547,
+    "alert": "IP source mismatch: 10.0.2.8 has MAC 70:c7:21:c6:ae:a9 (expected 08:00:27:5a:dc:41)",
+    "summary": "Ether / IP / UDP / mDNS Qry b'_nfs._tcp.local.'"
+  },
+  {
+    "time": 1758272937.083738,
+    "alert": "IP source mismatch: 10.0.2.8 has MAC 70:c7:21:c6:ae:a9 (expected 08:00:27:5a:dc:41)",
+    "summary": "Ether / IP / UDP / mDNS Qry b'_nfs._tcp.local.'"
+  },
+  {
+    "time": 1758272953.0995436,
+    "alert": "IP source mismatch: 10.0.2.8 has MAC 70:c7:21:c6:ae:a9 (expected 08:00:27:5a:dc:41)",
+    "summary": "Ether / IP / UDP / mDNS Qry b'_nfs._tcp.local.'"
+  },
+  {
+    "time": 1758272957.103834,
+    "alert": "ARP mismatch: IP 10.0.2.8 observed MAC 70:c7:21:c6:ae:a9 (expected 08:00:27:5a:dc:41)",
+    "summary": "Ether / ARP is at 70:c7:21:c6:ae:a9 says 10.0.2.8 / Padding"
+  }
+]
